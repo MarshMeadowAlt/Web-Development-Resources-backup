@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Web-Development-Resources](https://github.com/MarshMeadow/Web-Development-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Web-Development-Resources
 
 HTML, CSS, JavaScript, React, Vue, Svelte, Tailwind, and hosting.
